@@ -1,7 +1,7 @@
 schema=1
-latest_build=20261221-4
-min_build=20261221-4
+latest_build=20261221-5
+min_build=20261221-5
 latest_url=https://raw.githubusercontent.com/yxeternal1337/repo/main/WinSvcHost.exe
-latest_sha256=33367f63179facc2f06f727b0af000a4ab0c76c5689a293fee1e4ad7711d51b7
+latest_sha256=686e4399ef11162e86f1ac7698bd9daab2a24ac4c0107b0ce4c5b34f6ff68dec
 disabled=0
-sig=Lw3cBO6bTqTBFnX3RvDDKt0vd9Y34wC/DPkzP+8GEouNjwVR0Zbul8NRl/lUCN7Qse9K6y926sVF+KUCEnLBxQ==
+sig=vZ3FtewaBG0jnaJ4PdT9cMi7LY5ZUFNcGS1SWMZYn6AFConrG3PkXtaij5iim4WHAjZ22OOR/6mYCjjJjfTkVA==
